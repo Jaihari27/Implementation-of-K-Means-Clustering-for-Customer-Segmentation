@@ -27,8 +27,8 @@
 ```
 /*
 Program to implement the K Means Clustering for Customer Segmentation.
-Developed by: Rajanayagam K
-RegisterNumber:  212224060202
+Developed by: Jaihari S
+RegisterNumber:  212225230109
 */
 import pandas as pd
 import numpy as np
